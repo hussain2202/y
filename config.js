@@ -79,18 +79,18 @@ const SITE_CONFIG = {
   // ملحوظة: لو مفيش ملفات صوت لسه، المشغل هيشتغل بشكل تفاعلي جميل برضه
   playlist: [
     {
-      title: "وانت معايا 😍",
-      artist: "أغنيتنا",
-      src: "song1.mp3",
-      cover: "cover.jpg",
-      fallbackDuration: 36 // بالثواني في حالة عدم وجود ملف mp3
-    },
-    {
       title: "على حبك ❤️",
       artist: "أغنيتنا",
       src: "song2.mp3",
       cover: "photo1.jpeg",
       fallbackDuration: 41
+    },
+    {
+      title: "وانت معايا 😍",
+      artist: "أغنيتنا",
+      src: "song1.mp3",
+      cover: "cover.jpg",
+      fallbackDuration: 36 // بالثواني في حالة عدم وجود ملف mp3
     }
   ]
 };
