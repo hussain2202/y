@@ -4,7 +4,7 @@
 
 const SITE_CONFIG = {
   // 1. كلمة السر لفتح الظرف
-  password: "love",
+  password: "28/10/2009",
 
   // 2. بيانات الظرف في البداية
   envelopeTopLabel: "LOVE",
@@ -37,8 +37,8 @@ const SITE_CONFIG = {
   heroCoverImage: "cover.jpg", // صورة الخلفية الكبيرة في البداية
   counterSectionTitle: "بدايتنا 💞",
   // صيغة التاريخ: السنة-الشهر-اليومTالساعة:الدقيقة:الثانية
-  startDate: "2025-07-11T00:00:00",
-  startDateDisplayText: "💖 سوا من 11-07-2025 💖",
+  startDate: "2026-06-18T00:00:00",
+  startDateDisplayText: "💖 سوا من 18-06-2026 💖",
   counterFooterText: "❤️ كل ثانية بتعدي وانتِ في قلبي",
 
   // 5. قسم الذكريات والصور (تقدر تضيف أي عدد صور عاوزه هنا!)
@@ -46,30 +46,22 @@ const SITE_CONFIG = {
   memories: [
     {
       topTitle: "يوم ما قولتلك بحبك ❤️",
-      dateBadge: "📅 2026-11-08",
+      dateBadge: "📅 2026-06-18",
       image: "photo1.jpg",
       caption: "بحبك"
     },
     {
+      topTitle: " اول كلمه بحبك منك ❤️",
+      dateBadge: "📅 2026-05-28",
       image: "photo2.jpg",
       caption: "❤️"
     },
     {
+      topTitle: "اول مره اتكلمنا  ❤️",
+      dateBadge: "📅 2026-03-20",
       image: "photo3.jpg",
       caption: "ربنا يخليكي ليا"
-    },
-    {
-      image: "photo4.jpg",
-      caption: "فاكره الهديه دي"
-    },
-    {
-      image: "photo5.jpg",
-      caption: "ودي"
-    },
-    {
-      image: "photo6.jpg",
-      caption: "يوم ميتنسيش ❤️😂"
-    }
+
   ],
 
   // 6. الرسالة النهائية (تظهر لما تدوس على زرار message)
